@@ -1,0 +1,30 @@
+{
+  "model": "X-T4",
+  "slug": "x-t4",
+  "processor": "Unknown",
+  "file": "FWUP0024.DAT",
+  "version": "2.18",
+  "kind": 6,
+  "status": "READ-ONLY",
+  "sha256": "853d273b5603d3a2b93493f0ebd6a762b0b4b6bdc70317777775ae5f8ed93bc5",
+  "streams": [
+    {
+      "file": "stream_00_0x260274.bin",
+      "offsetHex": "0x260274",
+      "wordBits": 32,
+      "baseHex": "0x1021000",
+      "entryHex": "0x12910c4",
+      "gzName": "stream_00_0x260274.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x5c0274.bin",
+      "offsetHex": "0x5c0274",
+      "wordBits": 32,
+      "baseHex": "0x1e0f000",
+      "entryHex": "0x1e1de60",
+      "gzName": "stream_01_0x5c0274.c.gz",
+      "funcs": 1
+    }
+  ]
+}
